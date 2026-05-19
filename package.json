@@ -1,0 +1,22 @@
+TOKEN=SEU_TOKEN_AQUI
+
+{
+  "name": "matubia-ticket",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
+
+npm install
+
+npm install
+
+logo.pngi
+
+ndex.html
